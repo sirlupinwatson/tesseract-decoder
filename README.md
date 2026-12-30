@@ -1,14 +1,14 @@
-<div align="center">
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/74a52d92-f7b4-40ed-a0e9-09b611fcbd9a" width="300" alt="Tesseract Decoder Logo">
 </p>
 
+<div align="center">
+  
 # [Tesseract Decoder](https://quantumlib.github.io/tesseract-decoder)
 
 A Search-Based Decoder for Quantum Error Correction.
 
-[![Licensed under the Apache 2.0 open-source license](https://img.shields.io/badge/License-Apache%202.0-3c60b1.svg?logo=opensourceinitiative\&logoColor=white\&style=flat-square)](https://github.com/quantumlib/tesseract-decoder/blob/main/LICENSE)
+[![Licensed under the Apache 2.0 open-source license](https://img.shields.io/badge/License-Apache%202.0-3c60b1.svg?logo=opensourceinitiative&logoColor=white&style=flat-square)](https://github.com/quantumlib/tesseract-decoder/blob/main/LICENSE)
 ![C++](https://img.shields.io/badge/C++-20-fcbc2c?style=flat-square&logo=C%2B%2B&logoColor=white)
 
 [Installation](#installation) &ndash;
@@ -21,7 +21,6 @@ A Search-Based Decoder for Quantum Error Correction.
 
 </div>
 
-
 Tesseract is a Most Likely Error decoder designed for Low Density Parity Check (LDPC) quantum
 error-correcting codes. It applies pruning heuristics and manifold orientation techniques during a
 search over the error subsets to identify the most likely error configuration consistent with the
@@ -29,7 +28,6 @@ observed syndrome. Tesseract achieves significant speed improvements over tradit
 programming-based decoders while maintaining comparable accuracy at moderate physical error rates.
 
 We tested the Tesseract decoder for:
-
 *   Surface codes
 *   Color codes
 *   Bivariate-bicycle codes
@@ -41,8 +39,7 @@ We tested the Tesseract decoder for:
     running a [Dijkstra algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) with early
     stop for high performance.
 *   **Stim and DEM Support**: processes [Stim](https://github.com/quantumlib/stim) circuit files and
-    [Detector Error Model
-    (DEM)](https://github.com/quantumlib/Stim/blob/main/doc/file_format_dem_detector_error_model.md)
+    [Detector Error Model - (DEM)](https://github.com/quantumlib/Stim/blob/main/doc/file_format_dem_detector_error_model.md)
     files with arbitrary error models. Zero-probability error instructions are
     automatically removed when a DEM is loaded.
 *   **Parallel Decoding**: uses multithreading to accelerate the decoding process, making it
